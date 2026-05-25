@@ -153,8 +153,7 @@ void Homework04_Run()
 	int betvalue = 0;
 
 	int arraypos1 = 0;
-	int arraypos2 = 0;
-	int arraypos3 = 0; // 추가 뽑기용
+	int arraypos2 = 0; // 추가 뽑기용 
 
 	char player_pick1 = 0;
 	char player_pick2 = 0; // 추가 뽑기용
